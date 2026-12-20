@@ -12,7 +12,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\..\src\GHLearning.EasyRebusRabbitMQ.Doamin\GHLearning.EasyRebusRabbitMQ.Doamin.csproj" />
+    <ProjectReference Include="..\..\src\GHLearning.EasyRebusRabbitMQ.Domain\GHLearning.EasyRebusRabbitMQ.Domain.csproj" />
   </ItemGroup>
 
 </Project>

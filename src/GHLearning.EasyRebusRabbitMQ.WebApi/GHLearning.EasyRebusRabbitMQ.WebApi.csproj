@@ -8,7 +8,7 @@
 
 	<ItemGroup>
 		<ProjectReference Include="..\GHLearning.EasyRebusRabbitMQ.Application\GHLearning.EasyRebusRabbitMQ.Application.csproj" />
-		<ProjectReference Include="..\GHLearning.EasyRebusRabbitMQ.Doamin\GHLearning.EasyRebusRabbitMQ.Doamin.csproj" />
+		<ProjectReference Include="..\GHLearning.EasyRebusRabbitMQ.Domain\GHLearning.EasyRebusRabbitMQ.Domain.csproj" />
 		<ProjectReference Include="..\GHLearning.EasyRebusRabbitMQ.Infrastructure\GHLearning.EasyRebusRabbitMQ.Infrastructure.csproj" />
 		<ProjectReference Include="..\GHLearning.EasyRebusRabbitMQ.SharedKernel\GHLearning.EasyRebusRabbitMQ.SharedKernel.csproj" />
 	</ItemGroup>

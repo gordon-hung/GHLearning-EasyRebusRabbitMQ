@@ -1,4 +1,4 @@
-﻿using GHLearning.EasyRebusRabbitMQ.Doamin.Events;
+﻿using GHLearning.EasyRebusRabbitMQ.Domain.Events;
 using Microsoft.Extensions.Logging;
 using Rebus.Handlers;
 

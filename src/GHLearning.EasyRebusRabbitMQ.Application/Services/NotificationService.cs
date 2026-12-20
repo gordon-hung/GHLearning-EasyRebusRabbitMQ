@@ -1,8 +1,8 @@
 ﻿using GHLearning.EasyRebusRabbitMQ.Application.Abstractions.Services;
 using GHLearning.EasyRebusRabbitMQ.Application.Dtos;
-using GHLearning.EasyRebusRabbitMQ.Doamin.Entities;
-using GHLearning.EasyRebusRabbitMQ.Doamin.Events;
-using GHLearning.EasyRebusRabbitMQ.Doamin.Repositories;
+using GHLearning.EasyRebusRabbitMQ.Domain.Entities;
+using GHLearning.EasyRebusRabbitMQ.Domain.Events;
+using GHLearning.EasyRebusRabbitMQ.Domain.Repositories;
 using GHLearning.EasyRebusRabbitMQ.SharedKernel;
 
 namespace GHLearning.EasyRebusRabbitMQ.Application.Services;

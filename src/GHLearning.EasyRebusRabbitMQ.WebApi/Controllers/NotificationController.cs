@@ -1,6 +1,6 @@
 ﻿using GHLearning.EasyRebusRabbitMQ.Application.Abstractions.Services;
 using GHLearning.EasyRebusRabbitMQ.Application.Dtos;
-using GHLearning.EasyRebusRabbitMQ.Doamin.Entities;
+using GHLearning.EasyRebusRabbitMQ.Domain.Entities;
 using Microsoft.AspNetCore.Mvc;
 
 namespace GHLearning.EasyRebusRabbitMQ.WebApi.Controllers;

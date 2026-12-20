@@ -1,12 +1,12 @@
-﻿namespace GHLearning.EasyRebusRabbitMQ.Doamin.Events;
+﻿namespace GHLearning.EasyRebusRabbitMQ.Domain.Events;
 
-public class NotificationSentEvent
+public class UrgentNotificationEvent
 {
     public Guid NotificationId { get; }
     public string Title { get; }
     public string Message { get; }
 
-    public NotificationSentEvent(Guid notificationId, string title, string message)
+    public UrgentNotificationEvent(Guid notificationId, string title, string message)
     {
         NotificationId = notificationId;
         Title = title;

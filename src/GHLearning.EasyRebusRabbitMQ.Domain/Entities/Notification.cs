@@ -1,4 +1,4 @@
-﻿namespace GHLearning.EasyRebusRabbitMQ.Doamin.Entities;
+﻿namespace GHLearning.EasyRebusRabbitMQ.Domain.Entities;
 
 public class Notification
 {
