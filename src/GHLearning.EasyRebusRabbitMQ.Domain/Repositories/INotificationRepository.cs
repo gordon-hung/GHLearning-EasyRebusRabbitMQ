@@ -1,6 +1,6 @@
-﻿using GHLearning.EasyRebusRabbitMQ.Doamin.Entities;
+﻿using GHLearning.EasyRebusRabbitMQ.Domain.Entities;
 
-namespace GHLearning.EasyRebusRabbitMQ.Doamin.Repositories;
+namespace GHLearning.EasyRebusRabbitMQ.Domain.Repositories;
 
 public interface INotificationRepository
 {

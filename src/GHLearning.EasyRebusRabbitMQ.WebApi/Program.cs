@@ -1,5 +1,5 @@
 ﻿using GHLearning.EasyRebusRabbitMQ.Application.DependencyInjection;
-using GHLearning.EasyRebusRabbitMQ.Doamin.Events;
+using GHLearning.EasyRebusRabbitMQ.Domain.Events;
 using GHLearning.EasyRebusRabbitMQ.Infrastructure;
 using GHLearning.EasyRebusRabbitMQ.Infrastructure.DependencyInjection;
 using Microsoft.EntityFrameworkCore;

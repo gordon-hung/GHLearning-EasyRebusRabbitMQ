@@ -1,4 +1,4 @@
-﻿using GHLearning.EasyRebusRabbitMQ.Doamin.Repositories;
+﻿using GHLearning.EasyRebusRabbitMQ.Domain.Repositories;
 using GHLearning.EasyRebusRabbitMQ.Infrastructure.EventHandlers;
 using GHLearning.EasyRebusRabbitMQ.Infrastructure.Persistence;
 using GHLearning.EasyRebusRabbitMQ.Infrastructure.Repositories;

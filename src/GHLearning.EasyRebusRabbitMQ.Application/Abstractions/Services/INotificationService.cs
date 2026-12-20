@@ -1,5 +1,5 @@
 ﻿using GHLearning.EasyRebusRabbitMQ.Application.Dtos;
-using GHLearning.EasyRebusRabbitMQ.Doamin.Entities;
+using GHLearning.EasyRebusRabbitMQ.Domain.Entities;
 
 namespace GHLearning.EasyRebusRabbitMQ.Application.Abstractions.Services;
 

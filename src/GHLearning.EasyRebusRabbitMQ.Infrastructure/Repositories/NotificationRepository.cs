@@ -1,5 +1,5 @@
-﻿using GHLearning.EasyRebusRabbitMQ.Doamin.Entities;
-using GHLearning.EasyRebusRabbitMQ.Doamin.Repositories;
+﻿using GHLearning.EasyRebusRabbitMQ.Domain.Entities;
+using GHLearning.EasyRebusRabbitMQ.Domain.Repositories;
 using GHLearning.EasyRebusRabbitMQ.Infrastructure.Entities;
 using Microsoft.EntityFrameworkCore;
 

@@ -1,6 +1,6 @@
-﻿using GHLearning.EasyRebusRabbitMQ.Doamin.Entities;
+﻿using GHLearning.EasyRebusRabbitMQ.Domain.Entities;
 
-namespace GHLearning.EasyRebusRabbitMQ.DoaminTests;
+namespace GHLearning.EasyRebusRabbitMQ.DomainTests;
 
 public class NotificationTests
 {
