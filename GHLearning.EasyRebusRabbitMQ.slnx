@@ -9,5 +9,6 @@
   <Folder Name="/tests/">
     <Project Path="tests/GHLearning.EasyRebusRabbitMQ.ApplicationTests/GHLearning.EasyRebusRabbitMQ.ApplicationTests.csproj" Id="d877d09e-47a8-487c-bfea-d554246df637" />
     <Project Path="tests/GHLearning.EasyRebusRabbitMQ.DomainTests/GHLearning.EasyRebusRabbitMQ.DomainTests.csproj" Id="b74e535d-4a7c-4c07-8760-8b074eb9745b" />
+    <Project Path="tests/GHLearning.EasyRebusRabbitMQ.WebApiTests/GHLearning.EasyRebusRabbitMQ.WebApiTests.csproj" />
   </Folder>
 </Solution>

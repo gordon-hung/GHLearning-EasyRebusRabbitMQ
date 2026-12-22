@@ -35,7 +35,7 @@ Swagger UI：`/swagger`（Development 環境）。
 | `GHLearning.EasyRebusRabbitMQ.Infrastructure` | `NotificationDbContext`、持久化實體、repository、`SqlUnitOfWork`、`RebusEventBus`、訊息處理器 |
 | `GHLearning.EasyRebusRabbitMQ.SharedKernel` | `IDomainEvent`、`IEventBus`、`IGuidGenerator`、`ISqlUnitOfWork` |
 | `GHLearning.EasyRebusRabbitMQ.WebApi` | `NotificationController`、`Program.cs` |
-| `tests/*` | `DomainTests`、`ApplicationTests`（xUnit + NSubstitute） |
+| `tests/*` | `DomainTests`、`ApplicationTests`、`WebApiTests`（xUnit + NSubstitute），不需要 RabbitMQ 伺服器 |
 
 相依方向由外向內：WebApi → Application → Domain。Domain 層不得引用 Infrastructure。
 

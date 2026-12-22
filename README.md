@@ -35,7 +35,7 @@ Swagger UI: `/swagger` (Development).
 | `GHLearning.EasyRebusRabbitMQ.Infrastructure` | `NotificationDbContext`, persistence entities, repository, `SqlUnitOfWork`, `RebusEventBus`, message handlers |
 | `GHLearning.EasyRebusRabbitMQ.SharedKernel` | `IDomainEvent`, `IEventBus`, `IGuidGenerator`, `ISqlUnitOfWork` |
 | `GHLearning.EasyRebusRabbitMQ.WebApi` | `NotificationController`, `Program.cs` |
-| `tests/*` | `DomainTests`, `ApplicationTests` (xUnit + NSubstitute) |
+| `tests/*` | `DomainTests`, `ApplicationTests`, `WebApiTests` (xUnit + NSubstitute). No RabbitMQ server is needed. |
 
 Dependencies point inwards: WebApi → Application → Domain. The Domain layer never references Infrastructure.
 
