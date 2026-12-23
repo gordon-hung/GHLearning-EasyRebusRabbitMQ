@@ -1,4 +1,4 @@
-# ghlearning-easyrebusrabbitmq
+# ghlearning-rebus-rabbitmq-sample
 
 **English** | [繁體中文](README.zh-TW.md)
 
@@ -30,11 +30,11 @@ Swagger UI: `/swagger` (Development).
 
 | Project | Layer |
 |---|---|
-| `GHLearning.EasyRebusRabbitMQ.Domain` | `Notification` entity, domain events, `INotificationRepository` - no external dependencies |
-| `GHLearning.EasyRebusRabbitMQ.Application` | `INotificationService` / `NotificationService`, DTOs |
-| `GHLearning.EasyRebusRabbitMQ.Infrastructure` | `NotificationDbContext`, persistence entities, repository, `SqlUnitOfWork`, `RebusEventBus`, message handlers |
-| `GHLearning.EasyRebusRabbitMQ.SharedKernel` | `IDomainEvent`, `IEventBus`, `IGuidGenerator`, `ISqlUnitOfWork` |
-| `GHLearning.EasyRebusRabbitMQ.WebApi` | `NotificationController`, `Program.cs` |
+| `GHLearning.RebusRabbitMQSample.Domain` | `Notification` entity, domain events, `INotificationRepository` - no external dependencies |
+| `GHLearning.RebusRabbitMQSample.Application` | `INotificationService` / `NotificationService`, DTOs |
+| `GHLearning.RebusRabbitMQSample.Infrastructure` | `NotificationDbContext`, persistence entities, repository, `SqlUnitOfWork`, `RebusEventBus`, message handlers |
+| `GHLearning.RebusRabbitMQSample.SharedKernel` | `IDomainEvent`, `IEventBus`, `IGuidGenerator`, `ISqlUnitOfWork` |
+| `GHLearning.RebusRabbitMQSample.WebApi` | `NotificationController`, `Program.cs` |
 | `tests/*` | `DomainTests`, `ApplicationTests`, `WebApiTests` (xUnit + NSubstitute). No RabbitMQ server is needed. |
 
 Dependencies point inwards: WebApi → Application → Domain. The Domain layer never references Infrastructure.
@@ -47,7 +47,7 @@ Prerequisites: [.NET 11 SDK](https://dotnet.microsoft.com/download) and RabbitMQ
 docker run -d --name rabbitmq -p 5672:5672 -p 15672:15672 rabbitmq:management
 dotnet build
 dotnet test
-dotnet run --project src/GHLearning.EasyRebusRabbitMQ.WebApi
+dotnet run --project src/GHLearning.RebusRabbitMQSample.WebApi
 ```
 
 ## For AI agents

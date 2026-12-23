@@ -1,0 +1,7 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\GHLearning.RebusRabbitMQSample.SharedKernel\GHLearning.RebusRabbitMQSample.SharedKernel.csproj" />
+  </ItemGroup>
+
+</Project>

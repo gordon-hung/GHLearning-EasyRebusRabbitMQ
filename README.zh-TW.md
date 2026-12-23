@@ -1,4 +1,4 @@
-# ghlearning-easyrebusrabbitmq
+# ghlearning-rebus-rabbitmq-sample
 
 [English](README.md) | **繁體中文**
 
@@ -30,11 +30,11 @@ Swagger UI：`/swagger`（Development 環境）。
 
 | 專案 | 分層 |
 |---|---|
-| `GHLearning.EasyRebusRabbitMQ.Domain` | `Notification` 實體、領域事件、`INotificationRepository`，不依賴外部套件 |
-| `GHLearning.EasyRebusRabbitMQ.Application` | `INotificationService`／`NotificationService`、DTO |
-| `GHLearning.EasyRebusRabbitMQ.Infrastructure` | `NotificationDbContext`、持久化實體、repository、`SqlUnitOfWork`、`RebusEventBus`、訊息處理器 |
-| `GHLearning.EasyRebusRabbitMQ.SharedKernel` | `IDomainEvent`、`IEventBus`、`IGuidGenerator`、`ISqlUnitOfWork` |
-| `GHLearning.EasyRebusRabbitMQ.WebApi` | `NotificationController`、`Program.cs` |
+| `GHLearning.RebusRabbitMQSample.Domain` | `Notification` 實體、領域事件、`INotificationRepository`，不依賴外部套件 |
+| `GHLearning.RebusRabbitMQSample.Application` | `INotificationService`／`NotificationService`、DTO |
+| `GHLearning.RebusRabbitMQSample.Infrastructure` | `NotificationDbContext`、持久化實體、repository、`SqlUnitOfWork`、`RebusEventBus`、訊息處理器 |
+| `GHLearning.RebusRabbitMQSample.SharedKernel` | `IDomainEvent`、`IEventBus`、`IGuidGenerator`、`ISqlUnitOfWork` |
+| `GHLearning.RebusRabbitMQSample.WebApi` | `NotificationController`、`Program.cs` |
 | `tests/*` | `DomainTests`、`ApplicationTests`、`WebApiTests`（xUnit + NSubstitute），不需要 RabbitMQ 伺服器 |
 
 相依方向由外向內：WebApi → Application → Domain。Domain 層不得引用 Infrastructure。
@@ -47,7 +47,7 @@ Swagger UI：`/swagger`（Development 環境）。
 docker run -d --name rabbitmq -p 5672:5672 -p 15672:15672 rabbitmq:management
 dotnet build
 dotnet test
-dotnet run --project src/GHLearning.EasyRebusRabbitMQ.WebApi
+dotnet run --project src/GHLearning.RebusRabbitMQSample.WebApi
 ```
 
 ## 給 AI agent
